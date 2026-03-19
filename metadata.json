@@ -1,0 +1,5 @@
+{
+  "name": "Sistema de Laudos Parasitológicos - UFES",
+  "description": "Sistema para emissão de laudos técnicos coproparasitológicos do Laboratório de Parasitologia do Hospital Veterinário da UFES.",
+  "requestFramePermissions": []
+}
